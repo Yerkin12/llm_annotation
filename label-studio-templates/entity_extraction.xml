@@ -1,0 +1,14 @@
+<View>
+  <View style="padding: 25px; box-shadow: 2px 2px 8px #CCC;">
+    <Header value="Entity Extraction for LLM Fine-Tuning"/>
+    <Text name="text" value="$text"/>
+    <Labels name="label" toName="text">
+      <Label value="PERSON" background="red"/>
+      <Label value="ORG" background="darkorange"/>
+      <Label value="GPE" background="orange"/> <!-- Geopolitical Entity -->
+      <Label value="LAW" background="green"/> <!-- Document/Law Reference -->
+      <Label value="DATE" background="blue"/>
+      <Label value="SECTOR_TERM" background="purple"/> <!-- Sector-specific terminology -->
+    </Labels>
+  </View>
+</View>

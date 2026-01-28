@@ -1,0 +1,13 @@
+<View>
+  <Header value="Generate SQL from Natural Language Query"/>
+  <View style="border: 1px solid #CCC; padding: 15px; margin-bottom: 15px;">
+    <Header value="Reference Table Schema:"/>
+    <Text name="schema_context" value="$db_schema" />
+  </View>
+
+  <Header value="Natural Language Query:"/>
+  <TextArea name="natural_query" toName="schema_context" editable="false" rows="2" value="$nl_query" />
+
+  <Header value="Corresponding SQL Query:"/>
+  <TextArea name="sql_query" toName="schema_context" editable="true" rows="5" placeholder="Write the corresponding SQL query here..." />
+</View>

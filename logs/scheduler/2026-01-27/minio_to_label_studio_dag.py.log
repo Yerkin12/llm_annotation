@@ -1,0 +1,378 @@
+[2026-01-27T05:46:38.326+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:46:38.326+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:46:38.327+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:46:38.327+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:46:38.331+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:46:38.330+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:46:38.331+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:46:38.342+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.017 seconds
+[2026-01-27T05:47:08.501+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:47:08.502+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:47:08.502+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:47:08.502+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:47:08.505+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:47:08.504+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:47:08.505+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:47:08.515+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.014 seconds
+[2026-01-27T05:47:38.678+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:47:38.678+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:47:38.679+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:47:38.679+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:47:38.682+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:47:38.681+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:47:38.682+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:47:38.693+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.017 seconds
+[2026-01-27T05:48:08.930+0000] {processor.py:161} INFO - Started process (PID=186) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:48:08.930+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:48:08.931+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:48:08.930+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:48:08.932+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:48:08.932+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:48:08.933+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:48:08.942+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.014 seconds
+[2026-01-27T05:48:36.173+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:48:36.173+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:48:36.174+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:48:36.173+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:48:36.175+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:48:36.175+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:48:36.175+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:48:36.185+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.014 seconds
+[2026-01-27T05:49:06.365+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:49:06.365+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:49:06.366+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:49:06.366+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:49:06.367+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:49:06.367+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:49:06.368+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:49:06.377+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.013 seconds
+[2026-01-27T05:49:36.546+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:49:36.547+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:49:36.547+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:49:36.547+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:49:36.550+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:49:36.549+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:49:36.550+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:49:36.560+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.016 seconds
+[2026-01-27T05:50:45.429+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:50:45.430+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:50:45.430+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:50:45.430+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:50:45.432+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:50:45.432+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:50:45.432+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:50:45.441+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.014 seconds
+[2026-01-27T05:51:15.618+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:51:15.619+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:51:15.619+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:51:15.619+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:51:15.622+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:51:15.622+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:51:15.622+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:51:15.637+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.021 seconds
+[2026-01-27T05:51:45.820+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:51:45.821+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:51:45.821+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:51:45.821+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:51:45.825+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:51:45.824+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:51:45.825+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:51:45.839+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.020 seconds
+[2026-01-27T05:52:16.045+0000] {processor.py:161} INFO - Started process (PID=186) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:52:16.046+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:52:16.046+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:52:16.046+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:52:16.048+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:52:16.048+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:52:16.048+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:52:16.060+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.016 seconds
+[2026-01-27T05:52:46.298+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:52:46.299+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:52:46.299+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:52:46.299+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:52:46.303+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:52:46.302+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:52:46.303+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:52:46.317+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.021 seconds
+[2026-01-27T05:53:16.549+0000] {processor.py:161} INFO - Started process (PID=196) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:53:16.550+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:53:16.550+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:53:16.550+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:53:16.553+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:53:16.553+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:53:16.554+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:53:16.567+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.020 seconds
+[2026-01-27T05:53:46.824+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:53:46.825+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:53:46.826+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:53:46.825+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:53:46.829+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:53:46.828+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:53:46.829+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:53:46.842+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.020 seconds
+[2026-01-27T05:54:17.071+0000] {processor.py:161} INFO - Started process (PID=206) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:54:17.071+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:54:17.072+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:54:17.072+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:54:17.075+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:54:17.074+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:54:17.075+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:54:17.088+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.019 seconds
+[2026-01-27T05:54:47.348+0000] {processor.py:161} INFO - Started process (PID=211) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:54:47.348+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:54:47.349+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:54:47.349+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:54:47.352+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:54:47.351+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:54:47.352+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:54:47.364+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.019 seconds
+[2026-01-27T05:55:17.648+0000] {processor.py:161} INFO - Started process (PID=216) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:55:17.649+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:55:17.650+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:55:17.650+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:55:17.653+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:55:17.653+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:55:17.654+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:55:17.669+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.023 seconds
+[2026-01-27T05:55:47.995+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:55:47.996+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:55:47.996+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:55:47.996+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:55:48.001+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:55:48.000+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:55:48.001+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:55:48.016+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.024 seconds
+[2026-01-27T05:56:18.333+0000] {processor.py:161} INFO - Started process (PID=226) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:56:18.334+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:56:18.335+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:56:18.334+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:56:18.339+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:56:18.338+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:56:18.339+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:56:18.355+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.027 seconds
+[2026-01-27T05:56:48.751+0000] {processor.py:161} INFO - Started process (PID=231) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:56:48.752+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:56:48.753+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:56:48.753+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:56:48.756+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:56:48.755+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:56:48.757+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:56:48.771+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.021 seconds
+[2026-01-27T05:57:19.529+0000] {processor.py:161} INFO - Started process (PID=238) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:57:19.530+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:57:19.530+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:57:19.530+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:57:19.533+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:57:19.532+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:57:19.533+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:57:19.544+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.016 seconds
+[2026-01-27T05:57:49.823+0000] {processor.py:161} INFO - Started process (PID=243) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:57:49.824+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:57:49.825+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:57:49.824+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:57:49.829+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:57:49.828+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:57:49.829+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:57:49.845+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.025 seconds
+[2026-01-27T05:58:20.148+0000] {processor.py:161} INFO - Started process (PID=248) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:58:20.149+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:58:20.150+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:58:20.149+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:58:20.153+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:58:20.153+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:58:20.154+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:58:20.170+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.024 seconds
+[2026-01-27T05:58:50.475+0000] {processor.py:161} INFO - Started process (PID=253) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:58:50.476+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:58:50.477+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:58:50.476+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:58:50.480+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:58:50.479+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:58:50.480+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:58:50.494+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.021 seconds
+[2026-01-27T05:59:20.807+0000] {processor.py:161} INFO - Started process (PID=258) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:59:20.808+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:59:20.808+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:59:20.808+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:59:20.813+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:59:20.812+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:59:20.813+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:59:20.833+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.029 seconds
+[2026-01-27T05:59:51.126+0000] {processor.py:161} INFO - Started process (PID=263) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:59:51.127+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T05:59:51.128+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:59:51.128+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:59:51.132+0000] {logging_mixin.py:188} INFO - [2026-01-27T05:59:51.131+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T05:59:51.133+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T05:59:51.148+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.025 seconds
+[2026-01-27T06:00:21.396+0000] {processor.py:161} INFO - Started process (PID=268) to work on /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T06:00:21.397+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_label_studio_dag.py for tasks to queue
+[2026-01-27T06:00:21.398+0000] {logging_mixin.py:188} INFO - [2026-01-27T06:00:21.398+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T06:00:21.402+0000] {logging_mixin.py:188} INFO - [2026-01-27T06:00:21.401+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/minio_to_label_studio_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/minio_to_label_studio_dag.py", line 5, in <module>
+    from airflow.providers.amazon.hooks.s3 import S3Hook
+ModuleNotFoundError: No module named 'airflow.providers.amazon.hooks'
+[2026-01-27T06:00:21.402+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/minio_to_label_studio_dag.py
+[2026-01-27T06:00:21.417+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_label_studio_dag.py took 0.024 seconds
